@@ -4,7 +4,7 @@ name: Angular Docker Build and Push to ECR
 on:
   push:
     branches:
-      - main
+      - master
 
 permissions:
   id-token: write
